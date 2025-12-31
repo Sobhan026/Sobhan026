@@ -45,11 +45,12 @@ I’m especially interested in:
 
 ---
 
-## 🌱 Currently Learning
+### 🌱 Currently Learning
 
-- Advanced NLP methods
-- Deep learning architectures
-- Designing scalable AI systems
+![Advanced NLP](https://img.shields.io/badge/Advanced%20NLP-in%20progress-blue?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-in%20progress-blueviolet?style=flat-square)
+![GenAI](https://img.shields.io/badge/GenAI-exploring-lightgrey?style=flat-square)
+
 
 ---
 
